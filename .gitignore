@@ -1,0 +1,29 @@
+# Python
+
+__pycache__/
+*.pyc
+
+# Virtual Environment
+
+venv/
+venv_level_2_student_management/
+
+# SQLite Database
+
+*.db
+
+# VS Code
+
+.vscode/
+
+# JetBrains
+
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+farook_delete.py
+
